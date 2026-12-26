@@ -58,15 +58,17 @@ Adventure grows the spirit: Climbing a mountain, racing a country road, or backp
 
 I went to the Florida Keys the next year and had a dive vacation. They provided four days of beautiful diving in warm, clear water with lots of coral and wildlife. I saw sharks, turtles, manta rays, and more on this trip. Someone fortunately had a camera on the trip to capture some of the moments.
 
-{% youtube "https://www.youtube.com/watch?v=7poQ1XRX_Jk" %}
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7poQ1XRX_Jk?si=3H6piiAObTG4X6WU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 I got my advanced certification the very next year. That was incredible as well. Just the same stuff with some extra practice. With that comes deeper depths. I hope to get out to the ["Meg-Ledge"](https://dan.org/alert-diver/article/megalodon-ledge-diving/) sometime soon. Here is a video of a dive off the [James J Francesconi Tug](https://olympusdiving.com/james-j-francesconi-tug). The color is not accurate, the water was very blue and visible that day. 
 
 A ball of Amber Jacks:
-{% youtube "https://youtu.be/liIqbwsPr1c" %}
-  
+<iframe width="560" height="315" src="https://www.youtube.com/embed/liIqbwsPr1c?si=6o9fieWTH0I_UPKw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 <p><br></p>
 Barracuda below the belly of the boat:
-{% youtube "https://youtu.be/yVS1Exy3nUk" %}  
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yVS1Exy3nUk?si=jxmb2JMsCRSm8Peh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  
 <p><br></p> 
 I'll see you in the water some time soon!
