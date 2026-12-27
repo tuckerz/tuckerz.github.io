@@ -54,7 +54,6 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
-  - jekyll-youtube
 
 permalink: /blog/:year/:month/:day/:title/
 
